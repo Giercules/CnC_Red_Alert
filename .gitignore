@@ -1,0 +1,25 @@
+# Build output
+/build/
+/sdl-port/build/
+
+# Downloaded dependencies (re-fetched by build-ra.ps1)
+/deps/
+
+# Cursor / agent working files
+/agent-tools/
+/terminals/
+InstallationLog.txt
+
+# Windows / compiler cruft
+*.obj
+*.o
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Keep scripts and source; ignore built game binaries
+/build/**/*.exe
+/build/**/*.dll
